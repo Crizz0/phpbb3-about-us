@@ -21,6 +21,8 @@ namespace crizzo\aboutus\acp;
 class acp_aboutus_module
 {
 	public $u_action;
+	public $tpl_name;
+	public $page_title;
 
 	public function main()
 	{
